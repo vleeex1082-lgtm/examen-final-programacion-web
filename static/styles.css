@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+}
+
+/* Menú principal */
+.pagina-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.boton-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.boton-menu:hover,
+.boton-menu:focus {
+    opacity: 0.85;
+}
+
+.rosado {
+    background-color: #b10fb0;
+}
+
+.verde {
+    background-color: #8ac71f;
+}
+
+/* Formularios */
+.tarjeta {
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555555;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0062cc;
+}
+
+/* Resultados y mensajes */
+.resultado {
+    margin-top: 15px;
+    color: #000000;
+    text-align: left;
+}
+
+.mensaje {
+    text-align: left;
+}
+
+.correcto {
+    color: #1e7b30;
+}
+
+.error {
+    color: #b3261e;
+}
+
+.volver {
+    display: block;
+    margin-top: 20px;
+    color: #007bff;
+    font-size: 14px;
+}
