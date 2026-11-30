@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block titulo %}Inicio de sesión{% endblock %}
+
+{% block contenido %}
+    <main class="tarjeta">
+        <h1>Inicio de sesión</h1>
+
+        <form method="post" action="{{ url_for('ejercicio2') }}">
+            <label for="nombre">Ingresa tu nombre</label>
+            <input type="text" id="nombre" name="nombre" value="{{ nombre }}" required>
+
+            <label for="clave">Ingresa tu contraseña</label>
+            <input type="password" id="clave" name="clave" required>
+
+            <button type="submit">Verificar</button>
+        </form>
+
+        {% if mensaje %}
+            <p class="mensaje {{ 'correcto' if correcto else 'error' }}">{{ mensaje }}</p>
+        {% endif %}
+
+        <a class="volver" href="{{ url_for('inicio') }}">Volver al menú</a>
+    </main>
+{% endblock %}
